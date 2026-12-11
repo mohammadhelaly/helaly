@@ -53,7 +53,7 @@ const ContactForm = () => {
 
   const { isOnline } = useOnlineStatus();
 
-  const timeoutRef = useRef<NodeJS.Timeout | null>(null);
+  const timeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const toggleNotification = (
     variant: "info" | "success" | "error" | "warning",

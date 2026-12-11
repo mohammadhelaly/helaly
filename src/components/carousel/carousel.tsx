@@ -36,7 +36,7 @@ const Carousel = (props: Props) => {
   const [current, setCurrent] = useState(0);
   const [direction, setDirection] = useState<"forward" | "backward">("forward");
   const [buttonsDisabled, setButtonsDisabled] = useState(false);
-  const intervalRef = useRef<NodeJS.Timeout | null>(null);
+  const intervalRef = useRef<ReturnType<typeof setInterval> | null>(null);
 
   const transition = {
     type: "tween",
