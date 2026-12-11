@@ -14,6 +14,7 @@ import Dataiku from "./dataiku-monocolor.svg";
 import Docker from "./docker-monocolor.svg";
 import Java from "./java-monocolor.svg";
 import MySql from "./mysql-monocolor.svg";
+import Sqlite from "./sqlite-monocolor.svg";
 import JavaScript from "./javascript-monocolor.svg";
 import ReactJs from "./reactjs-monocolor.svg";
 import NextJs from "./nextjs.svg";
@@ -53,6 +54,7 @@ export {
   ExclamationCircle,
   Java,
   MySql,
+  Sqlite,
   JavaScript,
   ReactJs,
   Python,

@@ -8,7 +8,7 @@ import {
   Java,
   JavaScript,
   MongoDbBlack as MongoDb,
-  MySql,
+  Sqlite,
   NextJs,
   NodeJs,
   GraphQL,
@@ -45,8 +45,8 @@ const skillsData = [
     icon: <JavaScript className="h-full w-full fill-black" />,
   },
   {
-    name: "MySQL",
-    icon: <MySql className="h-full w-full scale-125 fill-black" />,
+    name: "SQLite",
+    icon: <Sqlite className="h-full w-full scale-150 fill-black" />,
   },
   {
     name: "MongoDB",

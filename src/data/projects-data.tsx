@@ -7,6 +7,7 @@ import {
   NodeJs,
   ExpressJs,
   SocketIo,
+  Sqlite,
 } from "@/assets/icons";
 
 const projectsData = [
@@ -20,7 +21,7 @@ const projectsData = [
       "/assets/images/learnly-3.jpg",
     ],
     description: [
-      "An online learning platform for students and instructors to enroll in and create courses, developed using React.js, Node.js, Express.js, MongoDB and Socket.io.",
+      "An online learning platform for students and instructors to enroll in and create courses.",
       "It includes features such as a course marketplace, a course creator, livestreams and real-time chatting.",
     ],
     stack: [
@@ -56,6 +57,9 @@ const projectsData = [
     stack: [
       {
         icon: <ReactJs className="h-full w-full fill-white" />,
+      },
+      {
+        icon: <Sqlite className="h-full w-full scale-150 fill-white" />,
       },
     ],
   },
